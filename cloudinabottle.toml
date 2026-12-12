@@ -1,0 +1,9 @@
+
+[app]
+name = "dinoverse"
+version = "1.0.0"
+description = "Dinoverse PWA Game"
+
+[runtime.container]
+image = "Dockerfile"
+port = 80
